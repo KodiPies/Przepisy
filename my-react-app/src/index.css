@@ -1,0 +1,169 @@
+@import url("https://fonts.googleapis.com/css?family=Poppins:200,300,400,500,600,700,800,900&display=swap");
+
+/* GLOBAL */
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  background: #0f1117;
+  color: #fff;
+}
+
+/* HEADER */
+.header {
+  text-align: center;
+  padding: 2rem 1rem;
+}
+.header h1 {
+  font-size: 3rem;
+  color: #2af598;
+  margin-bottom: 1rem;
+}
+.search-filters {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+.input {
+  background: #1a1c23;
+  border: 1px solid #333;
+  color: #fff;
+  padding: 0.75rem 1.25rem;
+  border-radius: 0.75rem;
+}
+.input:focus {
+  outline: none;
+  border-color: #2af598;
+  box-shadow: 0 0 10px #2af59855;
+}
+
+/* FORMULARZ */
+.form-column.card {
+  background: #1a1c23cc;
+  padding: 2rem;
+  border-radius: 1rem;
+  width: 350px;
+  margin: 0 auto 2rem; /* centrowanie i odstęp */
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.ingredient-row {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+.input.small {
+  width: 60px;
+}
+.btn, .btn-secondary {
+  border: none;
+  border-radius: 0.75rem;
+  padding: 0.75rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.btn {
+  background: linear-gradient(135deg, #2af598, #00ffc8);
+  color: #000;
+}
+.btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 20px #2af59877;
+}
+.btn-secondary {
+  background: transparent;
+  border: 1px solid #2af598;
+  color: #2af598;
+}
+.btn-secondary:hover {
+  background: #2af59822;
+  transform: scale(1.05);
+}
+.btn-secondary.small {
+  padding: 0.4rem 0.6rem;
+  font-size: 0.8rem;
+}
+.totals {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  color: #2af598;
+}
+
+/* PRZEPISY */
+.recipes-section {
+  max-width: 1200px;
+  margin: 0 auto 2rem;
+}
+.recipes-section h2 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  color: #2af598;
+  text-shadow: 0 0 10px #2af59855;
+}
+.recipes-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+}
+.recipe-card {
+  background: #1a1c23cc;
+  padding: 1.5rem;
+  border-radius: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+  transition: 0.3s;
+}
+.recipe-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 25px #2af59855;
+}
+.recipe-card h3 {
+  margin: 0;
+  font-size: 1.4rem;
+}
+.category-label {
+  background: #2af598;
+  color: #000;
+  padding: 0.3rem 0.6rem;
+  border-radius: 0.5rem;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  width: fit-content;
+}
+.recipe-card ul {
+  margin: 0;
+  padding-left: 1.2rem;
+}
+.card-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5rem;
+  margin-top: auto;
+}
+
+/* STOPKA */
+.footer {
+  text-align: center;
+  padding: 1.5rem;
+  font-size: 0.9rem;
+  color: #888;
+  border-top: 1px solid #333;
+}
+
+/* RESPONSYWNOŚĆ */
+@media(max-width:900px){
+  .recipes-grid {
+    grid-template-columns: 1fr;
+  }
+  .form-column.card {
+    width: 100%;
+    max-width: 400px;
+    margin-bottom: 2rem;
+  }
+}
